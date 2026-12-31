@@ -1,4 +1,5 @@
 # DramaLearn · 美剧学堂
+<img width="1280" height="640" alt="repository-open-graph" src="https://github.com/user-attachments/assets/4f5f3d2e-62cf-4e61-b940-d71cba2ab5ff" />
 
 DramaLearn（美剧学堂）是基于 [FongMi TV](https://github.com/FongMi/TV) / CatVod 生态二次开发的 Android 手机端影音应用（mobile flavor）。保留原有点播、直播、EPG/回看、Spider（JavaScript / Python）、解析、投屏、本地 HTTP 服务、字幕与弹幕等能力，内置面向美剧学习的字幕学习工具，并围绕 **WebHome 自定义首页** 提供一整套增强能力。
 
@@ -64,6 +65,13 @@ DramaLearn（美剧学堂）是基于 [FongMi TV](https://github.com/FongMi/TV) 
 - **横屏极简控制栏**：横屏全屏时压缩为不超过 32dp 的细条，其余动作收进「⋯」横向抽屉，可一键切回经典栏；竖屏、锁屏、画中画保持原样。
 - **横屏 AB 掌握闭环**：AB 状态条显示「未掌握 X / 共 Y」与「只练未掌握」快捷入口，设好 A / B 后提示片段词数，训练后回到播放页继续 AB 循环并同步动态字幕。
 - **收藏方式与生词本流畅度**：收藏按钮右侧扩展「收藏 / 加入上次词集 / 加入新词集」三选，不改变原单击行为与卡片尺寸；生词本采用后台合并落盘、DiffUtil 局部刷新与搜索防抖，改善大词表下的卡顿。
+
+# 赞助支持
+
+本项目完全免费开源，如果对你学习美剧有帮助，可以赞助支持，任何赞助所得将会用于本项目的完善与更新
+<p align="center"><img width="220" src="https://github.com/user-attachments/assets/粘贴支付宝新地址" alt="支付宝" />&emsp;&emsp;<img width="220" src="https://github.com/user-attachments/assets/970a67e2-2d0a-4784-a402-4a015a8f7ca8" alt="微信支付" /></p>
+
+
 
 ## 文档
 
@@ -166,9 +174,6 @@ other/           项目 Logo 图片
 
 
 
-# 赞助支持
-
-本项目完全免费开源，如果对你学习美剧有帮助，可以赞助支持，任何赞助所得将会用于本项目的完善与更新
 
 
 
