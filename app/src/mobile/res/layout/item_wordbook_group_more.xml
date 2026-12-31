@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textview.MaterialTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/groupMoreBtn"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_wordbook_chip"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:textColor="?attr/webhtvColorOnWallpaper"
+    android:textSize="12sp"
+    tools:text="展开本组更多（已显示 200 / 350）" />

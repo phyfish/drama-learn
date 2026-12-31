@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 由 scripts/gen_app_icon.py 生成，请勿手工编辑 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M171.01,138.24L340.99,138.24A66.05,66.05 0 0,1 407.04,204.29L407.04,292.35A66.05,66.05 0 0,1 340.99,358.4L171.01,358.4A66.05,66.05 0 0,1 104.96,292.35L104.96,204.29A66.05,66.05 0 0,1 171.01,138.24zM187.71,175.36L324.29,175.36A45.63,45.63 0 0,1 369.92,220.99L369.92,275.65A45.63,45.63 0 0,1 324.29,321.28L187.71,321.28A45.63,45.63 0 0,1 142.08,275.65L142.08,220.99A45.63,45.63 0 0,1 187.71,175.36z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M171.42,353 219.75,353 177.46,401.43z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M228.71,198.71 228.71,297.93 303.13,248.32z" />
+</vector>
